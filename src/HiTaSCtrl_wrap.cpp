@@ -1472,7 +1472,7 @@ static jdoubleArray SWIG_JavaArrayOutDouble (JNIEnv *jenv, double *result, jsize
 
 #include "IProgressListener.h"
 #include "ICallback.h"
-#include "hitasctrl.h"
+#include "HiTaSCtrl.h"
 
 
 
